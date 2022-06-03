@@ -1,4 +1,4 @@
-Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop.
+Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop. There is a couple of different layers. I personally found this tutorial to be explaining the different layers types quitte well. [Video: Tutorial](https://www.youtube.com/watch?v=ck8ohhC0XdM)
 
 ![LDtk layer](https://ldtk.io/wp-content/uploads/2020/12/image.png)
 
