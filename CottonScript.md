@@ -224,84 +224,9 @@ NOT-YET-SUPPORTED
 
 ### config
 
-In Pulp there is a config variable which can be used to override some of Pulp’s default behaviors in the game script. For Cotton we have a file called `config.lua` where we configure all those variables.
+Since the config variables have grown a bit , we moved this section to a separate page.
 
-```lua
-config.autoAct = true
-```
-Controls whether the Player automatically interacts with sprites. The default value is `true`. When set to `false` you can use the act function to interact with the sprite or collect the item directly in front of the Player (usually from the Player’s confirm event handler).
-
-```lua
-config.inputRepeat = true
-```
-NOT-YET-SUPPORTED Controls whether button events fire repeatedly while held. The default value is `true`. When set to 0 button events only fire once when first pressed.
-
-```lua
-config.inputRepeatDelay = 0.4
-```
-NOT-YET-SUPPORTED Controls the time from the initial press to the first repeat.
-
-```lua
-config.inputRepeatBetween = 0.2
-```
-Controls the time between all subsequent repeats.
-
-```lua
-config.cameraFollow = false
-```
-Controls whether the camera follows the Player. The default value is `false`. When set to `true` the Player is drawn in the center of the screen and all other tiles are drawn relative to its centered position.
-
-```lua
-config.followCenterX = 12
-config.followCenterY = 7
-```
-NOT-YET-SUPPORTED Controls where the “center” of the screen is located. The default coordinates are the middle of the screen, `12`,`7`.
-
-```lua
-config.cameraFollowOverflowColor = "black"
-```
-Controls which color is drawn beyond the room’s borders when the camera is following the Player. The default is `black`.
-
-```lua
-config.cameraFollowOverflowImage = nil
-```
-Controls if an image is drawn beyond the room’s borders when the camera is following the Player. The default is `nil`. But can be set to any image in the `Images` folder by adding `Images/<yourimagename>` as value.
-
-The custom drawing functions are unaffected by the follow members (as they are primarily intended for stationary HUD elements). To offset the custom drawing functions subtract `event.px` and add `config.followCenterX` to the `x` coordinate and subtract `event.py` and add `config.followCenterY` to the `y` coordinate.
-
-```lua
-config.allowDismissRootMenu = `false`
-```
-Controls whether the menu at the bottom of a menu stack can be dismissed. The default value is `false`. When set to `true` the root menu can be dismissed by pressing the B button.
-
-```lua
-config.sayAdvanceDelay = 0.2
-```
-NOT-YET-SUPPORTED Controls the amount of time that must elapse before the player can advance or dismiss a text window. The default value is 0.2 seconds. This can help prevent the player from accidentally dismissing text before they have a chance to read it.
-
-```lua
-config.useFastLoader = false
-```
-Controls the usage of cached files. Levels will automatically be cached when the cache is not being used. The default value  is `false`. When set to `true` the cached levels will be used. This will increase performance on actual device. More information about the caching levels is found in the [https://github.com/unbelievableflavour/Cotton](Cotton Readme)
-
-```lua
-config.playerType = "grid"
-```
-Controls which type of player will spawn. The default value is `grid`. Options are: `grid`, `topdown`, `platformer`
-
-* `grid` means you are viewing the player from above, but locked to a grid. It can move freely in all directions but only to locations on the grid. (Pulp style)
-* `topdown` means you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
-* `platformer` means you are viewing the player from the side with gravity, but not locked to a grid. It can move freely in all directions except from above and down. Moving up and down is affected by gravity.
-
-```lua
-config.font = "Pulp"
-```
-Controls the font being used throughout the game. Fonts are read from the `fonts` folder.
-
-```lua
-config.showFPS = "false
-```
-Controls if the FPS counter is enabled. The default value  is `true`. When set to `false` the FPS counter will not be rendered.
+[Config Variables](https://github.com/unbelievableflavour/Cotton/wiki/Config-Variables)
 
 ### datetime
 
