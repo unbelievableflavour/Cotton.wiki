@@ -1,8 +1,8 @@
 CottonScript is a friendly scripting library that allows you to add Pulp-like interactivity to your Lua games. Its syntax is terse but powerful. A good rule of thumb when writing CottonScript is do less, less often.
 
-## General
+# General
 
-### Comments
+## Comments
 
 You can comment your Lua with two dashes:
 
@@ -12,7 +12,7 @@ You can comment your Lua with two dashes:
 
 Comments can appear on their own line or after a valid expression.
 
-### Handling events
+## Handling events
 
 Event handlers are written like so:
 
@@ -70,7 +70,7 @@ There is one more special catch-all event:
 * `any`: NOT-YET-SUPPORTED called before any event the game or a tile may receive
 This is useful with the `mimic` NOT-YET-SUPPORTED function to allow one tile to behave exactly like another without having to copy/paste behavior.
 
-### Variables
+## Variables
 
 All uninitialized variables have a default value of 0. Variables can hold a number or a string. 
 
@@ -96,7 +96,7 @@ or
 varName = 'some string'
 ```
 
-### Math
+## Math
 
 Lua supports simple arithmetic operations.
 
@@ -131,9 +131,9 @@ varName = varName + 1 * 2 -- now equals 2
 varName = varName - 1 + 1 - 2 -- equals 0 again
 ```
 
-### Control Flow
+## Control Flow
 
-#### Conditionals
+### Conditionals
 
 Conditionals in PulpScript take the following form:
 
@@ -165,7 +165,7 @@ if varName1 == 0 and varName2 == 0 then
 end
 ```
 
-#### Loops
+### Loops
 
 CottonScript also includes a while loop which can be thought of as a repeating if:
 
@@ -175,7 +175,7 @@ while varName==0 do
 end
 ```
 
-#### Returning
+### Returning
 
 User-defined functions and event handlers can return values. They can be exited early with `return` like so.
 
@@ -192,7 +192,7 @@ while varName==0 do
 end
 ```
 
-#### Continue
+### Continue
 
 You can also skip only 1 cycle of the while loop and keep going instead of completely returning from the loop like so:
 
@@ -210,7 +210,7 @@ while varName==0 do
 end
 ```
 
-### Persistent storage
+## Persistent storage
 
 Variables can be persisted across launches using the `store` and `restore` functions. A game’s persistent storage file can be found in the following locations, for the Playdate Simulator:
 `<SDKRoot>/Disk/Data/com.<author>.<name>/store.json`
@@ -218,17 +218,17 @@ Variables can be persisted across launches using the `store` and `restore` funct
 and on the hardware:
 `/Disk/Data/com.<author>.<name>/store.json`
 
-### event
+## event
 
 NOT-YET-SUPPORTED
 
-### config
+## config
 
 Since the config variables have grown a bit , we moved this section to a separate page.
 
 [Config Variables](https://github.com/unbelievableflavour/Cotton/wiki/Config-Variables)
 
-### datetime
+## datetime
 
 ```lua
 datetime()
@@ -253,7 +253,7 @@ timestamp()
 
 return seconds since midnight (hour 0), January 1 2000 UTC
 
-### String formatting
+## String formatting
 
 You can include variables in a string by adding `..` between the string and the variable:
 
@@ -261,9 +261,9 @@ You can include variables in a string by adding `..` between the string and the 
 log("count is now set to " .. count)
 ```
 
-## Functions
+# Functions
 
-### log
+## log
 
 ```lua
 log("message")
@@ -271,7 +271,7 @@ log("message")
 
 Logs message to the console. You can include variable values in log.
 
-### dump
+## dump
 
 ```lua
 dump()
@@ -279,7 +279,7 @@ dump()
 
 Logs the current values contained in the `config`, and persistent storage.
 
-### say
+## say
 
 ```lua
 say("message", at())
@@ -304,7 +304,7 @@ or
 say("message", at( 10, 10, 200, 100 ))
 ```
 
-### ask
+## ask
 
 ```lua
 ask("stringValue", at(), {
@@ -333,7 +333,7 @@ or
 ask("stringValue", at( x, y, w, h ), ...
 ```
 
-### menu
+## menu
 
 ```lua
 menu(at( 10, 10, 200, 100 ), {
@@ -378,7 +378,7 @@ menu( at( 10, 10, 200, 100 ), {
 })
 ```
 
-### fin
+## fin
 
 ```lua
 fin("message")
@@ -386,7 +386,7 @@ fin("message")
 
 Displays message in a text and marks the game as finished. Also triggers the finish event.
 
-### wait
+## wait
 
 ```lua
 wait(duration, function()
@@ -396,7 +396,7 @@ end)
 
 Note that this does not stop the run loop. If you do not want the player to be able to move during the pause you can call `ignore` before the `wait` call and `listen` at the end of its body.
 
-### tell
+## tell
 
 ```lua
 local otherTile = tell("id-of-the-entity")
@@ -410,7 +410,7 @@ local otherTile = tell("id-of-the-entity")
 otherTile:functionName()
 ```
 
-### ignore/listen
+## ignore/listen
 
 ```lua
 ignore()
@@ -422,7 +422,7 @@ listen()
 
 Toggle whether the game should accept user input or not. Does not affect advancing or dismissing text.
 
-### act
+## act
 
 ```lua
 act()
@@ -430,7 +430,7 @@ act()
 
 Make the player interact with the sprite or collect the item one tile in front of them based on their last movement direction. Note that this function is only really useful if you’ve set config.autoAct to `false`.
 
-### hide
+## hide
 
 ```lua
 hidePlayer()
@@ -438,7 +438,7 @@ hidePlayer()
 
 Prevents the Player from being drawn. Can only be called from the `Player` entity.
 
-### show
+## show
 
 ```lua
 showPlayer()
@@ -446,7 +446,7 @@ showPlayer()
 
 Makes sure the Player is being drawn. Can only be called from the `Player` entity.
 
-### window
+## window
 
 ```lua
 local window = window(at(x, y, w, h))
@@ -462,7 +462,7 @@ window:remove()
 ```
 to remove it afterwards.
 
-### sprite
+## sprite
 
 ```lua
 local sprite = sprite(imagePath, at(x, y))
@@ -479,7 +479,7 @@ to remove it afterwards.
 
 This function is an alternative for the `draw` function in Pulp, but less performance heavy.
 
-### label
+## label
 
 ```lua
 label("stringValue", at(x, y, w, h))
@@ -487,21 +487,21 @@ label("stringValue", at(x, y, w, h))
 
 Draws text `stringValue` at `x`,`y`. len is an optional maximum width to draw. lines is an optional maximum height to draw. Does not soft-wrap but does support the `\n` newline character for hard-wrapping. Can only be called from the Player’s draw event.
 
-### fill rect
+## fill rect
 
 ```lua
 fillRect(colorName, at(x, y, w, h))
 ```
 Fills a rect with colorName (either `white` or `black`) at `x`,`y` with dimensions `w`,`h`. (Coordinates and dimensions are in pixels.) Can only be called from the Player’s draw event.
 
-### fill circle
+## fill circle
 
 ```lua
 fillCircle(colorName, at(x, y, r))
 ```
 Fills a circle with colorName (either `white` or `black`) at `x`,`y` with dimensions `w`. (Coordinates and dimensions are in pixels.) Can only be called from the Player’s draw event.
 
-### sound
+## sound
 
 ```lua
 sound("audioFileName")
@@ -519,7 +519,7 @@ Do:
 sound("audioFileName", 0.5)
 ```
 
-### once
+## once
 
 ```lua
 once("audioFileName")
@@ -534,7 +534,7 @@ end)
 Plays the song matching `audioFileName.<extension>` located in `Source/sounds` then stops. Does nothing if the requested song is already playing.
 WIP, callback not yet working
 
-### loop
+## loop
 
 ```lua
 loop("audioFileName") 
@@ -542,7 +542,7 @@ loop("audioFileName")
 
 Plays the song matching `audioFileName.<extension>` located in `Source/sounds`, looping back to the beginning (or the song’s loopFrom point if set in the editor) each time it completes. Does nothing if the requested song is already playing.
 
-### stop
+## stop
 
 ```lua
 stop()
@@ -550,14 +550,14 @@ stop()
 
 Stops the currently playing song.
 
-### store
+## store
 
 ```lua
 store()
 ```
 Copies the current value of the global `save` variable into persistent storage.
 
-### restore
+## restore
 
 ```lua
 restore()
@@ -565,16 +565,16 @@ restore()
 
 Sets the global `save` variable to the `save` values from persistent storage.
 
-### toss
+## toss
 ```lua
 toss()
 ```
 
 Deletes the storage file.
 
-## Math functions
+# Math functions
 
-### random
+## random
 
 ```lua
 local varName = math.random (max)
@@ -585,65 +585,65 @@ local varName = math.random (min, max)
 ```
 Returns an integer between the positive integers `min` (or 0) and `max` inclusive.
 
-### floor
+## floor
 
 ```lua
 local varName = math.floor(num)
 ```
 Returns the largest integer less than or equal to the given number.
 
-### ceil
+## ceil
 
 ```lua
 local varName = math.ceil(num)
 ```
 Returns the next largest integer greater than or equal to the given number.
 
-### round
+## round
 
 ```lua
 Not supported
 ```
 Round is not supported by the math library. Though you could use `ceil` and `floor` as alternatives.
 
-### sine
+## sine
 
 ```lua
 local varName = math.sine(num)
 ```
 Returns the sine of the given number (in radians).
 
-### cosine
+## cosine
 
 ```lua
 local varName = math.cos(num)
 ```
 Returns the cosine of the given number (in radians).
 
-### tangent
+## tangent
 
 ```lua
 local varName = math.tan(num)
 ```
 Returns the tangent of the given number (in radians).
 
-### radians
+## radians
 
 ```lua
 local varName = math.rad(num)
 ```
 Returns the given number (in degrees) converted to radians.
 
-### degrees
+## degrees
 
 ```lua
 local varName = math.deg(num)
 ```
 Returns the given number (in radians) converted to degrees.
 
-## More functions
+# More functions
 
-### invert
+## invert
 
 ```lua
 invert()
@@ -655,7 +655,7 @@ local varName = invert()
 
 Causes all drawing to be inverted (white displays as black and vice versa) until called again. Returns `true` when drawing is inverted and `false` when drawing is not inverted.
 
-### isSolid
+## isSolid
 
 ```lua
 local varName = isSolid(entity)
@@ -663,7 +663,7 @@ local varName = isSolid(entity)
 
 Returns `true` if the entity is solid, otherwise returns `false`. Just to clarify: All entities with collisionTypes other than `overlap` are solid.
 
-### at
+## at
 
 ```lua
 at(x,y,w,h)
