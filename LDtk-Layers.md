@@ -1,0 +1,18 @@
+Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop.
+
+https://ldtk.io/wp-content/uploads/2020/12/image.png
+
+## IntGrid layers
+These layers are grids of Integer values (ie. 1, 2, 3 etc.). Each value is associated with a color and an optional string identifier (for easier access in your code).
+
+You can learn how to use IntGrid layers in [this tutorial](https://ldtk.io/docs/tutorials/intgrid-layers/).
+
+## Tile layers
+Tile layers contain bitmap images organized in a grid. These layers must be linked to an existing Tileset to work.
+
+You can learn how to use Tile layers in [this tutorial](https://ldtk.io/docs/tutorials/tile-layers/).
+
+## Entity layers
+These layers host Entity instances, which can be placed along the grid or in free mode.
+
+You can learn more about Entities in [this article](https://ldtk.io/docs/general/editor-components/entities/).
