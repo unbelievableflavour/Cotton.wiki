@@ -24,7 +24,7 @@ allowDiagonalMovement = false
 In topdown mode, you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/showcase/player_platformer.gif" />
+    <img src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/showcase/player_topdown.gif" />
 </p>
 
 ## Settings
@@ -48,7 +48,7 @@ player_max_gravity = 40
 With Platformer, you are viewing the player from the side. This player type has gravity, AND is not locked to a grid. It can move freely in all directions except up and down. Moving up and down is possible by button and is affected by gravity.
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/showcase/player_topdown.gif" />
+    <img src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/showcase/player_platformer.gif" />
 </p>
 
 ## Settings
