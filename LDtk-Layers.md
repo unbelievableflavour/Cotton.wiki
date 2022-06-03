@@ -3,6 +3,7 @@ Layers in LDtk can be of various types. Each one support different kind of data.
 ![LDtk layer](https://ldtk.io/wp-content/uploads/2020/12/image.png)
 
 ## IntGrid layers
+NOT-YET-SUPPORTED
 These layers are grids of Integer values (ie. 1, 2, 3 etc.). Each value is associated with a color and an optional string identifier (for easier access in your code).
 
 You can learn how to use IntGrid layers in [this tutorial](https://ldtk.io/docs/tutorials/intgrid-layers/).
