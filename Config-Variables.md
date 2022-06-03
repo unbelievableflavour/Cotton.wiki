@@ -80,4 +80,36 @@ Controls if the FPS counter is enabled. The default value  is `true`. When set t
 ```lua
 config.renderScale = 1
 ```
-Controls the resolutation that is shown on screen. default value is `1` and shows 400x240. When set to `2`; resolution is changed to 200x120.
+Controls the resolutation that is shown on screen. The default value is `1` and shows 400x240. When set to `2`; resolution is changed to 200x120.
+
+```lua
+interface.images.pages = "images/interface/16-16/pages-16-16.png",
+```
+Controls the path of the "pages" icon. By default the Pulp icon (in 16x16 pixels) is loaded. 
+But it can be changed to any icon you like. 
+Icon has to be 16x16 pixels on a renderScale of `1`.
+Icon has to be 8x8 pixels on a renderScale of `2`.
+
+```lua
+interface.images.prompt = "images/interface/16-16/prompt-table-16-16.png",
+```
+Controls the path of the "prompt" icon. By default the Pulp icon (in 16x16 pixels) is loaded. 
+But it can be changed to any icon you like. 
+Icon has to be 16x16 pixels on a renderScale of `1`.
+Icon has to be 8x8 pixels on a renderScale of `2`.
+
+```lua
+interface.images.cursorActive = "images/interface/16-16/cursor-active-16-16.png",
+```
+Controls the path of the "cursorActive" icon. By default the Pulp icon (in 16x16 pixels) is loaded. 
+But it can be changed to any icon you like. 
+Icon has to be 16x16 pixels on a renderScale of `1`.
+Icon has to be 8x8 pixels on a renderScale of `2`.
+
+```lua
+interface.images.dialog = "images/interface/16-16/dialog-20-20"
+```
+Controls the path of the image used for the "dialog" border and background. By default the Pulp border (in 20x20 pixels) is loaded. 
+But it can be changed to any icon you like. 
+Icon has to be 20x20 pixels on a renderScale of `1`.
+Icon has to be 10x10 pixels on a renderScale of `2`.
