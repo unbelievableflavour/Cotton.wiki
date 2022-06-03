@@ -1,10 +1,10 @@
 Setting up the environment variable on Windows takes a little more time the on other platforms. So I'd thought I'd help you guys out a bit.
 
-## Requirements.
+# Requirements.
 
 Playdate SDK should be installed.
 
-## Let's start!
+# Let's start!
 
 1. Search in Windows for the Playdate Simulator & open it's file location.
 
