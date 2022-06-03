@@ -28,4 +28,4 @@ You can learn more about Entities in [this article](https://ldtk.io/docs/general
 NOT-YET-TESTED
 Auto-layers are actually based on [IntGrid layers](https://ldtk.io/docs/tutorials/intgrid-layers/) with a twist: they have a Tileset linked to them and rules to paint tiles automatically.
 
-You can learn how to use Tile layers in [this tutorial](https://ldtk.io/docs/general/auto-layers/).
+You can learn how to use Auto-layer layers in [this tutorial](https://ldtk.io/docs/general/auto-layers/).
