@@ -1,11 +1,10 @@
-WOOPY WIP!
 # Introduction
 
-There are different types of Players to be configured in Cotton.
+There are different types of Players to be configured in Cotton. You can change the player type by changing the `config.playerType` variable in the `config.lua`. (More info can be found here: [Config Variables](https://github.com/unbelievableflavour/Cotton/wiki/Config-Variables))
 
 # Grid
 
-In Grid; you are viewing the player from above, but locked to a grid. It can move freely in all directions but only to locations on the grid. This is also the player style which probably reminds you the most of how things would work in Pulp.
+In Grid mode, you are viewing the player from above, but locked to a grid. It can move freely in all directions but only to locations on the grid. This is also the player style which probably reminds you the most of how things would work in Pulp.
 
 ## Settings
 
@@ -18,7 +17,7 @@ allowDiagonalMovement = false
 
 ## Topdown
 
-Topdown: means you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
+In topdown mode, you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
 
 ## Settings
 
@@ -38,7 +37,7 @@ player_max_gravity = 40
 
 # Platformer
 
-With Platformer you are viewing the player from the side. This player type has gravity, AND is not locked to a grid. It can move freely in all directions except up and down. Moving up and down is possible by button and is affected by gravity.
+With Platformer, you are viewing the player from the side. This player type has gravity, AND is not locked to a grid. It can move freely in all directions except up and down. Moving up and down is possible by button and is affected by gravity.
 
 ## Settings
 
