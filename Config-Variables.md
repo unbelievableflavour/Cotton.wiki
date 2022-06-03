@@ -95,6 +95,8 @@ Controls which type of player will spawn. The default value is `grid`. Options a
 * `topdown` means you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
 * `platformer` means you are viewing the player from the side with gravity, but not locked to a grid. It can move freely in all directions except from above and down. Moving up and down is affected by gravity.
 
+More information on different player types can be found here [Player Types](https://github.com/unbelievableflavour/Cotton/wiki/Player-Types)
+
 ## font
 
 ```lua
