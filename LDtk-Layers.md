@@ -1,6 +1,12 @@
-Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop. There is a couple of different layers. I personally found this tutorial to be explaining the different layers types quitte well. [Video: Tutorial](https://www.youtube.com/watch?v=ck8ohhC0XdM)
+Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop.
 
 ![LDtk layer](https://ldtk.io/wp-content/uploads/2020/12/image.png)
+
+# Video tutorial
+
+There is a couple of different layers. I personally found this tutorial to be explaining the different layers types quitte well. [Video: Tutorial](https://www.youtube.com/watch?v=ck8ohhC0XdM)
+
+# Layer types
 
 ## Integers
 These layers are grids of Integer values (ie. 1, 2, 3 etc.). Each value is associated with a color and an optional string identifier (for easier access in your code). We use this layer for determining collisions. Check the example project for collision configurations.
