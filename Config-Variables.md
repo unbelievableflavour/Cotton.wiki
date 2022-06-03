@@ -73,6 +73,11 @@ config.font = "Pulp"
 Controls the font being used throughout the game. Fonts are read from the `fonts` folder.
 
 ```lua
-config.showFPS = "false
+config.showFPS = false
 ```
 Controls if the FPS counter is enabled. The default value  is `true`. When set to `false` the FPS counter will not be rendered.
+
+```lua
+config.renderScale = 1
+```
+Controls the resolutation that is shown on screen. default value is `1` and shows 400x240. When set to `2`; resolution is changed to 200x120.
