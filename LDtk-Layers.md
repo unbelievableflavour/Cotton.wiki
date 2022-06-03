@@ -20,6 +20,4 @@ You can learn more about Entities in [this article](https://ldtk.io/docs/general
 
 ## Auto-layer
 NOT-YET-TESTED
-These layers host Entity instances, which can be placed along the grid or in free mode.
-
-You can learn more about Entities in [this article](https://ldtk.io/docs/general/editor-components/entities/).
+Auto-layers are actually based on [IntGrid layers](https://ldtk.io/docs/tutorials/intgrid-layers/) with a twist: they have a Tileset linked to them and rules to paint tiles automatically.
