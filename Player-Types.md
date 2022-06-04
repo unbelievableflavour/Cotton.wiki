@@ -12,17 +12,21 @@ In Grid mode, you are viewing the player from above, but locked to a grid. It ca
 
 ## Settings
 
-```lua
-tileSize = 16
+### tileSize
 
-transitionSpeed = 2
-allowDiagonalMovement = false
+```lua
+self:setProperty("tileSize", 16)
 ```
+
+Controls the size of the tiles in the grid that the player moves in.
+
 ### transitionMovement
 
 ```lua
-self:setProperty("transitionMovement", 3)
+self:setProperty("transitionMovement", false)
 ```
+
+Controls if the player moves to a tile instantly OR with transition.
 
 ### transitionSpeed
 
@@ -30,12 +34,22 @@ self:setProperty("transitionMovement", 3)
 self:setProperty("transitionSpeed", 2)
 ```
 
--- tileSize has to be in table of transitionSpeed. Examples: 
+Controls the speed of the transition that a player moves between tiles.
+
+TileSize has to be in table of transitionSpeed.
+Examples if tileSize = 16: 
 * 2=OK
 * 3=NOT OK
 * 4=OK
 * 6=NOT OK
 * 8=OK
+
+### allowDiagonalMovement = false
+```lua
+self:setProperty("allowDiagonalMovement", false)
+```
+
+Controls if the player can move on the diagonal axis.
 
 ## Topdown
 
