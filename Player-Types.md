@@ -2,6 +2,16 @@
 
 There are different types of Players to be configured in Cotton. You can change the player type by changing the `config.playerType` variable in the `config.lua`. (More info can be found here: [Config Variables](https://github.com/unbelievableflavour/Cotton/wiki/Config-Variables))
 
+# Updating player properties
+
+A player is a little different from entities and has it's own function called `setProperty` for updating player related settings.
+For instance, if you would want to update the `transitionMovement` variable of the player. 
+
+You would call the following from the `Player` script:
+```lua
+self:setProperty("transitionMovement", true)
+```
+
 # Grid
 
 In Grid mode, you are viewing the player from above, but locked to a grid. It can move freely in all directions but only to locations on the grid. This is also the player style which probably reminds you the most of how things would work in Pulp.
