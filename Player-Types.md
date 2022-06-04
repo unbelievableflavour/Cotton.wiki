@@ -18,6 +18,18 @@ transitionMovement = true
 transitionSpeed = 2
 allowDiagonalMovement = false
 ```
+## transitionSpeed
+
+```lua
+transitionSpeed = 2
+```
+
+-- tileSize has to be in table of transitionSpeed. Examples: 
+* 2=OK
+* 3=NOT OK
+* 4=OK
+* 6=NOT OK
+* 8=OK
 
 ## Topdown
 
