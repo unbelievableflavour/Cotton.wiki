@@ -146,7 +146,7 @@ self:setProperty("playerAirFriction", 0.2)
 
 Controls the friction (speed decrease) of the player after moving in the air.
 
-### other settings (details later)
+### Event more settings for platformer!
 
 ```lua
 jumpGrace = 0.1,
