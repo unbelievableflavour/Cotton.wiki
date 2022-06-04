@@ -83,7 +83,7 @@ In topdown mode, you are viewing the player from above, but not locked to a grid
 ### playerSpeed
 
 ```lua
-playerSpeed = 4
+self:setProperty("playerSpeed", 4)
 ```
 
 Controls the max speed of the player.
@@ -91,7 +91,7 @@ Controls the max speed of the player.
 ### playerAcceleration
 
 ```lua
-playerAcceleration = 1
+self:setProperty("playerAcceleration", 1)
 ```
 
 Controls the acceleration speed till max speed is reached.
@@ -99,7 +99,7 @@ Controls the acceleration speed till max speed is reached.
 ### playerGroundFriction
 
 ```lua
-playerGroundFriction = 0.8
+self:setProperty("playerGroundFriction", 0.8)
 ```
 
 Controls the friction (speed decrease) of the player after moving.
@@ -117,7 +117,7 @@ With Platformer, you are viewing the player from the side. This player type has 
 ### playerSpeed
 
 ```lua
-playerSpeed = 5
+self:setProperty("playerSpeed", 5)
 ```
 
 Controls the max speed of the player.
@@ -125,7 +125,7 @@ Controls the max speed of the player.
 ### playerAcceleration
 
 ```lua
-playerAcceleration = 1
+self:setProperty("playerAcceleration", 1)
 ```
 
 Controls the acceleration speed till max speed is reached.
@@ -133,7 +133,7 @@ Controls the acceleration speed till max speed is reached.
 ### playerGroundFriction
 
 ```lua
-playerGroundFriction = 0.8
+self:setProperty("playerGroundFriction", 0.8)
 ```
 
 Controls the friction (speed decrease) of the player after moving on ground.
@@ -141,7 +141,7 @@ Controls the friction (speed decrease) of the player after moving on ground.
 ### playerAirFriction
 
 ```lua
-playerAirFriction = 0.2
+self:setProperty("playerAirFriction", 0.2)
 ```
 
 Controls the friction (speed decrease) of the player after moving in the air.
