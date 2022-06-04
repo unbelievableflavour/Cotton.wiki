@@ -2,6 +2,15 @@
 
 There are different types of Players to be configured in Cotton. You can change the player type by changing the `config.playerType` variable in the `config.lua`. (More info can be found here: [Config Variables](https://github.com/unbelievableflavour/Cotton/wiki/Config-Variables))
 
+## Updating player image
+
+Player images can be updated just as you would do with an entity.
+You would call the following from the `Player` script:
+```lua
+self:setImage(asset("floppy"))
+```
+This would change the player image to a floppy!
+
 ## Updating playertype specific settings
 
 Player specific settings are a little different from updating config settings and have it's own function called `setProperty`.
