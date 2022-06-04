@@ -70,7 +70,7 @@ self:setProperty("allowDiagonalMovement", false)
 
 Controls if the player can move on the diagonal axis.
 
-## Topdown
+# Topdown
 
 In topdown mode, you are viewing the player from above, but not locked to a grid. It can move freely in all directions.
 
