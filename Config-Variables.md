@@ -50,8 +50,8 @@ Controls the offset of the “center” of the screen. The default coordinates a
 ## cameraFollowLock
 
 ```lua
-cameraFollowLockX = false,
-cameraFollowLockY = false,
+config.cameraFollowLockX = false,
+config.cameraFollowLockY = false,
 ```
 Controls which axises should be locked when `cameraFollow` is active. By default both axises are used.
 
