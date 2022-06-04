@@ -63,7 +63,7 @@ Examples if tileSize = 16:
 * 6=NOT OK
 * 8=OK
 
-### allowDiagonalMovement = false
+### allowDiagonalMovement
 ```lua
 self:setProperty("allowDiagonalMovement", false)
 ```
