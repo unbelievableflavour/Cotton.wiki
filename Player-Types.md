@@ -30,9 +30,9 @@ In topdown mode, you are viewing the player from above, but not locked to a grid
 ## Settings
 
 ```lua
-player_speed = 4
-player_acc = 1
-player_ground_friction = 0.8
+playerSpeed = 4
+playerAcceleration = 1
+playerGroundFriction = 0.8
 ```
 
 # Platformer
