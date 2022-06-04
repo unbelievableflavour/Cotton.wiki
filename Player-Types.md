@@ -14,14 +14,20 @@ In Grid mode, you are viewing the player from above, but locked to a grid. It ca
 
 ```lua
 tileSize = 16
-transitionMovement = true
+
 transitionSpeed = 2
 allowDiagonalMovement = false
 ```
-## transitionSpeed
+### transitionMovement
 
 ```lua
-transitionSpeed = 2
+self:setProperty("transitionMovement", 3)
+```
+
+### transitionSpeed
+
+```lua
+self:setProperty("transitionSpeed", 2)
 ```
 
 -- tileSize has to be in table of transitionSpeed. Examples: 
