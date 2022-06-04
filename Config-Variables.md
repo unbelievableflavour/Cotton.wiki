@@ -39,13 +39,21 @@ config.cameraFollow = false
 ```
 Controls whether the camera follows the Player. The default value is `false`. When set to `true` the Player is drawn in the center of the screen and all other tiles are drawn relative to its centered position.
 
-## followCenter
+## cameraFollowOffset
 
 ```lua
-config.followCenterX = 12
-config.followCenterY = 7
+config.cameraFollowOffsetX = 12
+config.cameraFollowOffsetY = 7
 ```
-NOT-YET-SUPPORTED Controls where the “center” of the screen is located. The default coordinates are the middle of the screen, `12`,`7`.
+Controls the offset of the “center” of the screen. The default coordinates are the middle of the screen, `0`,`0`.
+
+## cameraFollowLock
+
+```lua
+cameraFollowLockX = false,
+cameraFollowLockY = false,
+```
+Controls which axises should be locked when `cameraFollow` is active. By default both axises are used.
 
 ## cameraFollowOverflowColor
 
