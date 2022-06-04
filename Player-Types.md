@@ -80,7 +80,6 @@ In topdown mode, you are viewing the player from above, but not locked to a grid
 
 ## Settings
 
-
 ### playerSpeed
 
 ```lua
@@ -96,6 +95,8 @@ playerAcceleration = 1
 ```
 
 Controls the acceleration speed till max speed is reached.
+
+### playerGroundFriction
 
 ```lua
 playerGroundFriction = 0.8
@@ -113,11 +114,41 @@ With Platformer, you are viewing the player from the side. This player type has 
 
 ## Settings
 
+### playerSpeed
+
 ```lua
-playerSpeed = 5,
-playerAcceleration = 1,
-playerGroundFriction = 0.8,
-playerAirFriction = 0.3,
+playerSpeed = 5
+```
+
+Controls the max speed of the player.
+
+### playerAcceleration
+
+```lua
+playerAcceleration = 1
+```
+
+Controls the acceleration speed till max speed is reached.
+
+### playerGroundFriction
+
+```lua
+playerGroundFriction = 0.8
+```
+
+Controls the friction (speed decrease) of the player after moving on ground.
+
+### playerAirFriction
+
+```lua
+playerAirFriction = 0.2
+```
+
+Controls the friction (speed decrease) of the player after moving in the air.
+
+### other settings (details later)
+
+```lua
 jumpGrace = 0.1,
 jumpBuffer = 0.1,
 jumpLongPress = 0.12,
