@@ -2,6 +2,15 @@
 
 In Pulp there is a config variable which can be used to override some of Pulp’s default behaviors in the game script. For Cotton we have a file called `config.lua` where we configure all those variables.
 
+# Updating player properties
+
+A player is a little different from entities and has it's own function called `setProperty` for updating player related settings.
+For instance, if you would want to update the `transitionMovement` variable of the player. You would call:
+```
+self:setProperty("transitionMovement", true)
+```
+From the `Player` script.
+
 # Variables 
 
 ## autoAct
