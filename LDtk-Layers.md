@@ -1,4 +1,4 @@
-Layers in LDtk can be of various types. Each one support different kind of data. They can be organized from the Layer panel using simple drag and drop.
+Layers in LDtk can be of various types. Each one supports different kind of data. They can be organized from the Layer panel using simple drag and drop.
 
 ![LDtk layer](https://ldtk.io/wp-content/uploads/2020/12/image.png)
 
@@ -25,7 +25,7 @@ These layers host Entity instances, which can be placed along the grid or in fre
 You can learn more about Entities in [this article](https://ldtk.io/docs/general/editor-components/entities/).
 
 ## Auto-layer
-NOT-YET-TESTED
+
 Auto-layers are actually based on [IntGrid layers](https://ldtk.io/docs/tutorials/intgrid-layers/) with a twist: they have a Tileset linked to them and rules to paint tiles automatically.
 
 You can learn how to use Auto-layer layers in [this tutorial](https://ldtk.io/docs/general/auto-layers/).
