@@ -1,4 +1,5 @@
 Setting up the environment variable on Windows takes a little more time the on other platforms. So I'd thought I'd help you guys out a bit.
+**This process is NOT required for Mac or Linux.**
 
 # Requirements.
 
