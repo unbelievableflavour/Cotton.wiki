@@ -46,6 +46,10 @@ Cotton should be up and running.
 <br />
 
 6. Add `EntityTemplate` as parent for the Entity so it will act like an entity.
+Example script:
+```lua
+class("YourNewEntityNameHere", {}).extends(EntityTemplate)
+```
 
 <p align="left">
     <img
