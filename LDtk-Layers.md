@@ -1,8 +1,8 @@
 Layers in LDtk can be of various types. Each one supports different kind of data. They can be organized from the Layer panel using simple drag and drop. 
 
-**All current layers are supported in Cotton. (integer grid, entities, tiles, auto-layer)**
-
 ![LDtk layer](https://ldtk.io/wp-content/uploads/2020/12/image.png)
+
+**All current layers are supported in Cotton. (integer grid, entities, tiles, auto-layer)**
 
 # Video tutorial
 
