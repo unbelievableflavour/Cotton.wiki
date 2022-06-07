@@ -12,6 +12,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/1.png" />
 </p>
+<br />
 
 2. Right click the "Playdate Simulator" and open "properties".
 
@@ -19,6 +20,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/2.png" />
 </p>
+<br />
 
 3. Copy the "start in" location and keep it somewhere safe for later in the tutorial. This is your "SDK directory"
 
@@ -26,6 +28,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/3.png" />
 </p>
+<br />
 
 4. Search in Windows for environment variables and open it.
 
@@ -33,6 +36,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/4.png" />
 </p>
+<br />
 
 5. Click the "environment variables" button.
 
@@ -40,6 +44,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/5.png" />
 </p>
+<br />
 
 6. Click the "new" button.
 
@@ -47,6 +52,7 @@ Playdate SDK should be installed.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/6.png" />
 </p>
+<br />
 
 7. Type ```PLAYDATE_SDK_PATH``` in the "variable name" field & copy the "SDK directory" from before in the "variable value" field.
 Press OK afterwards!
