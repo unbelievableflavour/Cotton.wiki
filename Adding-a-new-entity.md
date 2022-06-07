@@ -60,9 +60,13 @@ Cotton should be up and running.
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/7.png" />
 </p>
 <br />
+
 8. Import your newly created entity file and add it to the dictionary.
 
 <p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/8.png" />
 </p>
+<br />
+
+9. That's it! You've now create a fully useable entity!
