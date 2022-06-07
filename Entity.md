@@ -22,3 +22,10 @@ The image can be set like so:
 ```lua
 self:setImage(asset("floppy"))
 ```
+
+# Removing an entity
+
+An entity can be removed like so:
+```lua
+self:remove()
+```
