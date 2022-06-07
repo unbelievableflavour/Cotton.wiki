@@ -11,7 +11,7 @@ Playdate SDK should be installed.
 
 <p align="left">
     <img
-    src="https://raw.githubusercontent.com/unbelievableflavour/cotton.wiki/master/Docs/images/environmentVariables/1.png" />
+    src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/1.png" />
 </p>
 <br />
 
