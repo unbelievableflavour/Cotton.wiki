@@ -10,7 +10,7 @@ Layers in LDtk can be of various types. Each one supports different kind of data
 
 There is a couple of different layers. I personally found this tutorial to be explaining the different layers types quitte well. [Video: Tutorial](https://www.youtube.com/watch?v=ck8ohhC0XdM)
 
-## Types
+## Different types of layers
 
 ### Integer grid
 These layers are grids of Integer values (ie. 1, 2, 3 etc.). Each value is associated with a color and an optional string identifier (for easier access in your code). We use this layer for determining collisions. Check the example project for collision configurations.
