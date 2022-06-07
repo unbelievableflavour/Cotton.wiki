@@ -6,49 +6,49 @@ Playdate SDK should be installed.
 
 # Let's start!
 
-1. Search in Windows for the Playdate Simulator & open it's file location.
+## 1. Search in Windows for the Playdate Simulator & open it's file location.
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/1.png" />
 </p>
 
-2. Right click the "Playdate Simulator" and open "properties".
+## 2. Right click the "Playdate Simulator" and open "properties".
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/2.png" />
 </p>
 
-3. Copy the "start in" location and keep it somewhere safe for later in the tutorial. This is your "SDK directory"
+## 3. Copy the "start in" location and keep it somewhere safe for later in the tutorial. This is your "SDK directory"
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/3.png" />
 </p>
 
-4. Search in Windows for environment variables and open it.
+## 4. Search in Windows for environment variables and open it.
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/4.png" />
 </p>
 
-5. Click the "environment variables" button.
+## 5. Click the "environment variables" button.
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/5.png" />
 </p>
 
-6. Click the "new" button.
+## 6. Click the "new" button.
 
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/environmentVariables/6.png" />
 </p>
 
-7. Type ```PLAYDATE_SDK_PATH``` in the "variable name" field & copy the "SDK directory" from before in the "variable value" field.
+## 7. Type ```PLAYDATE_SDK_PATH``` in the "variable name" field & copy the "SDK directory" from before in the "variable value" field.
 Press OK afterwards!
 
-8. Your done! The environment variable for the Playdate SDK should now be configured!
+## 8. Your done! The environment variable for the Playdate SDK should now be configured!
