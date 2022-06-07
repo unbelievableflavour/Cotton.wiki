@@ -11,6 +11,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/1.png" />
 </p>
+<br />
 
 2. Click the `+` button to create a new entity.
 
@@ -18,6 +19,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/2.png" />
 </p>
+<br />
 
 3. Give the entity a name and close it.
 
@@ -25,6 +27,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/3.png" />
 </p>
+<br />
 
 4. Open your `Cotton` in your favorite code editor and go to `Source/scripts/entities`. Create a new file there.
 
@@ -32,6 +35,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/4.png" />
 </p>
+<br />
 
 5. Make sure to **name it the same** as your `entity` in LDtk, just for consistency.
 
@@ -39,6 +43,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/5.png" />
 </p>
+<br />
 
 6. Add `EntityTemplate` as parent for the Entity so it will act like an entity.
 
@@ -46,6 +51,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/6.png" />
 </p>
+<br />
 
 7. Open the entityDictionary (`Source/scripts/entities/index.lua`).
 
@@ -53,7 +59,7 @@ Cotton should be up and running.
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/7.png" />
 </p>
-
+<br />
 8. Import your newly created entity file and add it to the dictionary.
 
 <p align="left">
