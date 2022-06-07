@@ -4,8 +4,6 @@ Setting up the environment variable on Windows takes a little more time the on o
 # Requirements.
 
 Playdate SDK should be installed.
-![1](https://user-images.githubusercontent.com/3491721/172421363-40bc7799-15ca-4743-91c4-cbb076d8631b.png)
-
 
 # Let's start!
 
