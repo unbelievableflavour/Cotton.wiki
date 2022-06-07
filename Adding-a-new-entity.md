@@ -7,7 +7,7 @@ Cotton should be up and running.
 # Let's start!
 
 1. Open LDtk and open the `Entities` Tab.
-<p align="center">
+<p align="left">
     <img
     src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/1.png" />
 </p>
