@@ -1,7 +1,24 @@
+Creating a new entity is a pretty simple process.
+
+# Requirements.
+
+Cotton should be up and running.
+
+# Let's start!
+
 1. Open LDtk and open the `Entities` Tab.
-![LDtk layer](https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/1.png)
+<p align="center">
+    <img
+    src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/1.png" />
+</p>
+
 2. Click the `+` button to create a new entity.
-![LDtk layer](https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/2.png)
+
+<p align="center">
+    <img
+    src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/2.png" />
+</p>
+
 3. Give the entity a name and close it.
 ![LDtk layer](https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/newEntities/3.png)
 4. Open your `Cotton` in your favorite code editor and go to `Source/scripts/entities`. Create a new file there.
