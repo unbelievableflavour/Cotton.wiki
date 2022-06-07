@@ -60,15 +60,10 @@ These are the built-in events:
 * `draw`: called on the Player 30 frames per second, before drawing
 * `interact`: called on an entity when the Player bumps into or acts upon it
 * `collect`: called on an entity when the Player steps onto or acts upon it
-* `change`: NOT-YET-SUPPORTED called on the game when the cursor moves to a different option in a menu or ask menu and when the menu first appears
-* `select`: NOT-YET-SUPPORTED called on the game when the player selects an option in a menu or ask menu
-* `dismiss`: NOT-YET-SUPPORTED called on the game when the player dismisses a menu submenu
-* `invalid`: NOT-YET-SUPPORTED called on the game when the player attempts to back out of an ask menu or selects an empty option
-
-There is one more special catch-all event:
-
-* `any`: NOT-YET-SUPPORTED called before any event the game or a tile may receive
-This is useful with the `mimic` NOT-YET-SUPPORTED function to allow one tile to behave exactly like another without having to copy/paste behavior.
+* `change`: called on the game when the cursor moves to a different option in a menu or ask menu and when the menu first appears
+* `select`: called on the game when the player selects an option in a `menu` or `ask` menu
+* `dismiss`: called on the game when the player dismisses a `menu` submenu
+* `invalid`: called on the game when the player attempts to back out of an `menu` or `ask` menu
 
 ## Variables
 
