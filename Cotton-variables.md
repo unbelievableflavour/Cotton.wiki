@@ -1,6 +1,6 @@
 # Introduction
 
-Cotton contains some handy variables. Here is an overview of them.
+Cotton contains some handy referencing variables.
 
 # variables
 
