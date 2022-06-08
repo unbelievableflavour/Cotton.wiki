@@ -23,6 +23,13 @@ The image can be set like so:
 self:setImage(asset("floppy"))
 ```
 
+# Setting an animated image
+
+An animated image can be set like so:
+```lua
+self:setAnimatedImage("floppy")
+```
+
 # Removing an entity
 
 An entity can be removed like so:
