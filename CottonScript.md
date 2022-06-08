@@ -215,7 +215,7 @@ and on the hardware:
 
 ## event
 
-NOT-YET-SUPPORTED
+`event` was a variable used in Pulp. And although this variable is really helpful in Pulp, it's not so helpful in Cotton. If you still find a need for this variable, please create a ticket so we will look for an alternative.
 
 ## config
 
