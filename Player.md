@@ -21,7 +21,9 @@ You would call the following from the `Player` script:
 self:setProperty("transitionMovement", true)
 ```
 
-# Grid
+## Player types
+
+### Grid
 
 In Grid mode, you are viewing the player from above, but locked to a grid. It can move freely in all directions but only to locations on the grid. This is also the player style which probably reminds you the most of how things would work in Pulp.
 
@@ -29,9 +31,9 @@ In Grid mode, you are viewing the player from above, but locked to a grid. It ca
     <img src="https://raw.githubusercontent.com/unbelievableflavour/cotton/master/Docs/images/showcase/player_grid.gif" />
 </p>
 
-## Settings
+#### Settings
 
-### tileSize
+##### tileSize
 
 ```lua
 self:setProperty("tileSize", 16)
@@ -39,7 +41,7 @@ self:setProperty("tileSize", 16)
 
 Controls the size of the tiles in the grid that the player moves in.
 
-### transitionMovement
+##### transitionMovement
 
 ```lua
 self:setProperty("transitionMovement", false)
