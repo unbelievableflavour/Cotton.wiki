@@ -16,7 +16,7 @@ Controls whether the Player automatically interacts with sprites. The default va
 ```lua
 config.inputRepeat = true
 ```
-NOT-YET-SUPPORTED Controls whether button events fire repeatedly while held. The default value is `true`. When set to `false` button events only fire once when first pressed. (UI will never repeat)
+Controls whether button events fire repeatedly while held. The default value is `true`. When set to `false` button events only fire once when first pressed. (UI will never repeat)
 
 ## inputRepeatBetween
 
