@@ -10,11 +10,15 @@ Cotton contains some handy variables. Here is an overview of them.
 cotton.game
 ```
 
+Contains a reference to the current game.
+
 ## cotton.room
 
 ```lua
 cotton.room
 ```
+
+Contains a reference to the currently active room.
 
 ## cotton.player
 
@@ -22,3 +26,4 @@ cotton.room
 cotton.player
 ```
 
+Contains a reference to the currently active player.
