@@ -18,13 +18,6 @@ config.inputRepeat = true
 ```
 NOT-YET-SUPPORTED Controls whether button events fire repeatedly while held. The default value is `true`. When set to `false` button events only fire once when first pressed. (UI will never repeat)
 
-## inputRepeatDelay
-
-```lua
-config.inputRepeatDelay = 0.4
-```
-NOT-YET-SUPPORTED Controls the time from the initial press to the first repeat.
-
 ## inputRepeatBetween
 
 ```lua
