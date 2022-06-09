@@ -16,13 +16,16 @@ You can add additional scenes by calling:
 ```lua 
 scene.pushOverlay(yourScene)
 ```
-## Back
+## back
 
 You can go back to the previous scene like so:
 ```lua
 scene.back()
 ```
-or to go back to a specific scene, call:
+
+## backTo
+
+To go back to a specific scene, call:
 ```lua
 scene.backTo(sceneIndex)
 ```
