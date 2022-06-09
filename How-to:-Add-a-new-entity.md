@@ -73,4 +73,4 @@ class("YourNewEntityNameHere", {}).extends(EntityTemplate)
 </p>
 <br />
 
-9. That's it! You've now create a fully useable entity!
+9. That's it! You've now created a fully useable entity!
