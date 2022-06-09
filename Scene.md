@@ -38,11 +38,10 @@ scene.isInStack(sceneObject)
 ```
 
 # Scene Object Functions
-
-Here is an example of the scene object:
+The scene object is the object that you give to the scene manager.
+Example of the most simple scene object:
 ```lua
-local exampleScene = {
-}
+local exampleScene = {}
 ```
 
 ## init
