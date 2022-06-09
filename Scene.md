@@ -1,13 +1,20 @@
 Cotton comes with an integrated `scene` switching library. This makes it possible to completely switch out of your current level/game, do something else like show a cutscene, and then come back!
 The default scene is loaded in `main.lua` with the `scene.set` function.
 
-# Functions
+# Scene Management Functions
 
-## Push
+## push
 
 You can add additional scenes by calling:
 ```lua 
 scene.push(yourScene)
+```
+
+## pushOverlay
+
+You can add additional scenes by calling:
+```lua 
+scene.pushOverlay(yourScene)
 ```
 ## Back
 
@@ -15,14 +22,50 @@ You can go back to the previous scene like so:
 ```lua
 scene.back()
 ```
-
-## Scene functions 
+or to go back to a specific scene, call:
 ```lua
-local secondScene = {
-}
+scene.backTo(sceneIndex)
+```
 
-function secondScene.init()
-    log("back!")
-    scene.back()
+# Scene Object Functions
+
+Here is an example of the scene object:
+```lua
+local exampleScene = {
+}
+```
+
+## init
+```lua
+function exampleScene.init()
+    -- log("I'm initialised!")
 end
 ```
+
+This function is called on initialisation.
+
+## resume
+```lua
+function exampleScene.resume()
+    -- log("I'm resuming!")
+end
+```
+This function is called when switching between scenes or resetting.
+
+## update
+
+function exampleScene.update()
+    -- log("I'm updating")
+end
+```
+
+This function is called in update loop.
+
+## shutdown
+```lua
+function exampleScene.shutdown()
+    -- log("I'm shutting down")
+end
+```
+
+This function is called on scene switching.
