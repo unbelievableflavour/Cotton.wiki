@@ -4,7 +4,7 @@ Cotton contains some handy referencing variables.
 
 # variables
 
-## cotton.game
+## game
 
 ```lua
 cotton.game
@@ -16,7 +16,7 @@ You can use this to call events and functions on the current game like so:
 cotton.game:load()
 ```
 
-## cotton.room
+## room
 
 ```lua
 cotton.room
@@ -28,7 +28,7 @@ You can use this to call events and functions on the current room like so:
 cotton.room:enter()
 ```
 
-## cotton.player
+## player
 
 ```lua
 cotton.player
