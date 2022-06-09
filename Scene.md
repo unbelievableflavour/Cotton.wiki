@@ -7,14 +7,14 @@ The default scene is loaded in `main.lua` with the `scene.set` function.
 
 You can add additional scenes by calling:
 ```lua 
-scene.push(yourScene)
+scene.push(sceneObject)
 ```
 
 ## pushOverlay
 
 You can add additional scenes by calling:
 ```lua 
-scene.pushOverlay(yourScene)
+scene.pushOverlay(sceneObject)
 ```
 ## back
 
@@ -27,7 +27,14 @@ scene.back()
 
 To go back to a specific scene, call:
 ```lua
-scene.backTo(sceneIndex)
+scene.backTo(sceneObject)
+```
+
+## isInStack
+To check if a scene is in the scene stack.
+
+```lua
+scene.isInStack(sceneObject)
 ```
 
 # Scene Object Functions
