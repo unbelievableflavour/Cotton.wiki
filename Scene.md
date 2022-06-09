@@ -64,6 +64,7 @@ This function is called when switching between scenes or resetting.
 
 ## update
 
+```lua
 function exampleScene.update()
     -- log("I'm updating")
 end
@@ -72,6 +73,7 @@ end
 This function is called in update loop.
 
 ## shutdown
+
 ```lua
 function exampleScene.shutdown()
     -- log("I'm shutting down")
