@@ -7,9 +7,19 @@ There are different types of Players to be configured in Cotton. You can change 
 Player images can be updated just as you would do with an entity.
 You would call the following from the `Player` script:
 ```lua
-self:setImage(asset("floppy"))
+function Player:enter()
+    self:setImage("images/computer")
+end
 ```
-This would change the player image to a floppy!
+This would change the player image to a computer!
+
+If you want an animated sprite, do it like so:
+```lua
+function Player:enter()
+    self:setImage("images/floppy", { animated = true, delay = 500, loop = true })
+end
+```
+This would change the player image to a moving floppy!
 
 # Updating playertype specific settings
 
