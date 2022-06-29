@@ -34,7 +34,9 @@ Auto-layers are actually based on [IntGrid layers](https://ldtk.io/docs/tutorial
 
 You can learn how to use Auto-layer layers in [this tutorial](https://ldtk.io/docs/general/auto-layers/).
 
-### Unsupported features
+## Unsupported features
+
+### Tile Stacking
 Tile stacking is found under the following button in LDtk.
 
 Due to the structure of the API. This is is currently not supported. So make sure you leave it disabled.
