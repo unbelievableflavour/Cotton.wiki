@@ -20,14 +20,14 @@ collisionTypes.bounce
 
 The image can be set like so:
 ```lua
-self:setImage(asset("floppy"))
+self:setImage("images/floppy")
 ```
 
 # Setting an animated image
 
 An animated image can be set like so:
 ```lua
-self:setAnimatedImage("floppy")
+self:setImage("images/floppy", { animated = true, delay = 500, loop = true })
 ```
 
 # Removing an entity
