@@ -5,13 +5,16 @@ An entity in Cotton is an interactable sprite that you can write custom code for
 Usually you would want to setup some stuff when initialising the Entity. Here is an example of a basic Floppy, initialised with a collision type "overlap", and an image.
 ```lua
 class("Floppy", {}).extends(EntityTemplate)
--- Wanna know what events are called on the entities? Check EntityTemplate!
 
 function Floppy:init(ldtk_entity)
+    -- Calls the default initialization functions.
     Floppy.super.init(self, ldtk_entity)
 
+    -- Set the collision to overlap.
     self:setCollisionType(collisionTypes.overlap)
-    self:setImage("images/floppy", { animated = true, delay = 500, loop = true })
+
+    -- Set the image to a floppy.
+    self:setImage("images/floppy")
 end
 ```
 
