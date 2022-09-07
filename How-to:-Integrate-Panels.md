@@ -2,7 +2,7 @@ Panels is an awesome library that can add comic-like cutscenes to your Cotton pr
 
 ![panels_with_cotton](https://user-images.githubusercontent.com/3491721/188434364-997023bc-7ba1-4e72-8ede-5a9d59cd23de.gif)
 
-1. Download Panels from: https://github.com/cadin/panels/tree/cutscene-support
+1. Download Panels from: https://github.com/cadin/panels
 1. Add Panels to your Cotton project under `Source/libraries/panels`.
 1. Add `import "libraries/panels/Panels"` to the top of your `main.lua` file.
 1. Wherever you want to add a cutscene, just add the following code:
