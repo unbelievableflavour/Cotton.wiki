@@ -83,7 +83,7 @@ NOT-YET-SUPPORTED Controls the amount of time that must elapse before the player
 ```lua
 config.useFastLoader = false
 ```
-Controls the usage of cached files. Levels will automatically be cached when the cache is not being used. The default value  is `false`. When set to `true` the cached levels will be used. This will increase performance on actual device. More information about the caching levels is found in the [https://github.com/unbelievableflavour/Cotton](Cotton Readme)
+Controls the usage of cached files. Levels will automatically be cached when the cache is not being used. The default value  is `false`. When set to `true` the cached levels will be used. This will increase performance on actual device. 
 
 ## playerType
 
