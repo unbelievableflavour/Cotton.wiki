@@ -1,4 +1,4 @@
-# Introduction
+> # Introduction
 
 In Pulp there is a config variable which can be used to override some of Pulp’s default behaviors in the game script. For Cotton we have a file called `config.lua` where we configure all those variables.
 
@@ -84,6 +84,7 @@ NOT-YET-SUPPORTED Controls the amount of time that must elapse before the player
 config.useFastLoader = false
 ```
 Controls the usage of cached files. Levels will automatically be cached when the cache is not being used. The default value  is `false`. When set to `true` the cached levels will be used. This will increase performance on actual device. 
+More information on using the fastLoader can be found here: (How to cache levels)[https://github.com/unbelievableflavour/Cotton/wiki/How-to:-Cache-Levels]
 
 ## playerType
 
